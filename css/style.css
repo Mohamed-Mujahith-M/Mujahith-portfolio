@@ -93,6 +93,8 @@ section {
     font-weight: bold;
 }
 
+
+
 /* Section Headings */
 
 section h2 {
@@ -411,4 +413,57 @@ footer {
         grid-template-columns: 1fr;
     }
 
+}
+/* Button Hover Effects */
+
+.home-buttons a {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#home .home-buttons a:hover {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.3);
+}
+
+/* extra fitting 1 */
+
+/* resume button add */
+
+/* .home-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.home-buttons a {
+    margin: 0;
+} */
+
+
+/* .resume-btn:hover {
+    background: #38bdf8;
+    color: #0b0f19;
+} */
+
+/* Button click effect */
+
+#home .home-buttons .resume-btn {
+    background: transparent !important;
+    color: #38bdf8 !important;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    padding: 12px 25px;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+#home .home-buttons .resume-btn:hover {
+    background: #38bdf8 !important;
+    color: #0b0f19 !important;
+    transform: translateY(-3px);
 }
